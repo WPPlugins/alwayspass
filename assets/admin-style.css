@@ -1,0 +1,558 @@
+/* ============================================================
+   AlwaysPass – Admin Page Styles
+   ============================================================ */
+
+   :root {
+	--ap-primary:       #6366f1;
+	--ap-primary-dark:  #4f46e5;
+	--ap-danger:        #ef4444;
+	--ap-danger-dark:   #dc2626;
+	--ap-success:       #22c55e;
+	--ap-success-dark:  #16a34a;
+	--ap-warning:       #f59e0b;
+	--ap-warning-soft:  #fff7ed;
+	--ap-warning-line:  #fed7aa;
+	--ap-warning-text:  #b45309;
+	--ap-danger-soft:   #fef2f2;
+	--ap-success-soft:  #dcfce7;
+	--ap-success-text:  #15803d;
+	--ap-text:          #111827;
+	--ap-muted:         #6b7280;
+	--ap-border:        #e5e7eb;
+	--ap-bg-card:       #ffffff;
+	--ap-bg-page:       #f9fafb;
+	--ap-radius:        12px;
+	--ap-shadow:        0 1px 3px rgba(0,0,0,.08), 0 4px 16px rgba(0,0,0,.06);
+}
+
+/* Wrapper */
+.alwayspass-wrap {
+	max-width: 680px;
+	margin: 28px auto 0;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	color: var(--ap-text);
+}
+
+/* Header */
+.alwayspass-header {
+	text-align: center;
+	margin-bottom: 28px;
+}
+
+.alwayspass-logo {
+	display: block;
+	width: auto;
+	height: 200px;
+	margin: 0 auto 16px;
+}
+
+.alwayspass-tagline {
+	color: var(--ap-muted);
+	font-size: 15px;
+	margin: 0;
+}
+
+/* Notice override */
+.alwayspass-notice {
+	max-width: 680px;
+	margin: 0 0 20px;
+}
+
+/* Card */
+.alwayspass-card {
+	background: var(--ap-bg-card);
+	border: 1px solid var(--ap-border);
+	border-radius: var(--ap-radius);
+	box-shadow: var(--ap-shadow);
+	padding: 28px 32px;
+}
+
+/* Status row */
+.alwayspass-status-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 14px;
+}
+
+.alwayspass-status-label {
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--ap-muted);
+	text-transform: uppercase;
+	letter-spacing: .05em;
+}
+
+/* Badge */
+.alwayspass-status-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-size: 13px;
+	font-weight: 600;
+	padding: 4px 12px;
+	border-radius: 999px;
+}
+
+.alwayspass-status-badge--active {
+	background: var(--ap-success-soft);
+	color: var(--ap-success-text);
+}
+
+.alwayspass-status-badge--inactive {
+	background: #f3f4f6;
+	color: var(--ap-muted);
+}
+
+.alwayspass-status-dot {
+	display: inline-block;
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+}
+
+.alwayspass-status-badge--active   .alwayspass-status-dot { background: var(--ap-success); }
+.alwayspass-status-badge--inactive .alwayspass-status-dot { background: var(--ap-muted); }
+
+/* Account chip (connected state header) */
+.alwayspass-account-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.alwayspass-account-chip--connected {
+	color: var(--ap-success-text);
+}
+
+.alwayspass-account-chip--connected .alwayspass-status-dot {
+	background: var(--ap-success);
+}
+
+/* Big state heading */
+.alwayspass-state-heading {
+	display: flex;
+	align-items: flex-start;
+	gap: 12px;
+	margin-bottom: 20px;
+}
+
+.alwayspass-state-icon {
+	width: 26px;
+	height: 26px;
+	flex-shrink: 0;
+	margin-top: 1px;
+}
+
+.alwayspass-state-icon--ok    { color: var(--ap-success); }
+.alwayspass-state-icon--muted { color: var(--ap-muted); }
+
+.alwayspass-state-title {
+	display: block;
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 1.2;
+}
+
+.alwayspass-state-title--ok {
+	color: var(--ap-success-text);
+}
+
+.alwayspass-state-sub {
+	display: block;
+	color: var(--ap-muted);
+	font-size: 13px;
+	margin-top: 3px;
+}
+
+/* Detail rows */
+.alwayspass-detail-row {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+	font-size: 13px;
+	padding: 7px 0;
+	border-top: 1px solid var(--ap-border);
+}
+
+.alwayspass-detail-label {
+	font-weight: 600;
+	color: var(--ap-muted);
+	min-width: 90px;
+}
+
+.alwayspass-detail-value {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	min-width: 0;
+}
+
+.alwayspass-detail-value code,
+.alwayspass-details-panel code {
+	font-size: 12px;
+	background: var(--ap-bg-page);
+	border: 1px solid var(--ap-border);
+	border-radius: 6px;
+	padding: 2px 8px;
+	color: var(--ap-primary-dark);
+	overflow-wrap: anywhere;
+}
+
+/* Copy button */
+.alwayspass-copy-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 26px;
+	height: 26px;
+	padding: 0;
+	border: 1px solid transparent;
+	border-radius: 6px;
+	background: none;
+	color: var(--ap-muted);
+	cursor: pointer;
+	flex-shrink: 0;
+	transition: background .15s, color .15s;
+}
+
+.alwayspass-copy-btn svg {
+	width: 14px;
+	height: 14px;
+}
+
+.alwayspass-copy-btn:hover,
+.alwayspass-copy-btn:focus {
+	background: var(--ap-bg-page);
+	color: var(--ap-text);
+}
+
+.alwayspass-copy-btn:focus-visible {
+	outline: 3px solid var(--ap-primary);
+	outline-offset: 1px;
+}
+
+.alwayspass-copy-btn.is-copied {
+	color: var(--ap-success);
+}
+
+/* Warning line (not-found state) */
+.alwayspass-warning-line {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	color: var(--ap-warning-text);
+	font-size: 15px;
+	font-weight: 600;
+	margin: 4px 0 6px;
+}
+
+.alwayspass-warning-line svg {
+	width: 18px;
+	height: 18px;
+	flex-shrink: 0;
+}
+
+.alwayspass-warning-sub {
+	color: var(--ap-muted);
+	font-size: 13px;
+	margin: 0 0 18px;
+}
+
+/* "What to do next?" panel */
+.alwayspass-info-panel {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+	background: var(--ap-warning-soft);
+	border: 1px solid var(--ap-warning-line);
+	border-radius: 10px;
+	padding: 14px 16px;
+}
+
+.alwayspass-info-panel svg {
+	width: 16px;
+	height: 16px;
+	flex-shrink: 0;
+	margin-top: 2px;
+	color: var(--ap-warning-text);
+}
+
+.alwayspass-info-title {
+	font-weight: 700;
+	font-size: 13px;
+	margin: 0 0 4px;
+}
+
+.alwayspass-info-body {
+	font-size: 13px;
+	color: var(--ap-muted);
+	margin: 0;
+}
+
+/* Connection details panel */
+.alwayspass-details-panel {
+	margin-top: 18px;
+	padding: 16px 18px;
+	background: var(--ap-bg-page);
+	border: 1px solid var(--ap-border);
+	border-radius: 10px;
+}
+
+.alwayspass-details-panel dl {
+	display: grid;
+	grid-template-columns: max-content 1fr;
+	gap: 8px 16px;
+	margin: 0 0 14px;
+	font-size: 13px;
+}
+
+.alwayspass-details-panel dt {
+	font-weight: 600;
+	color: var(--ap-muted);
+}
+
+.alwayspass-details-panel dd {
+	margin: 0;
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+/* Lock note (not-found state footer) */
+.alwayspass-lock-note {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	color: var(--ap-muted);
+	font-size: 12px;
+	margin: 18px 0 0;
+	padding-top: 14px;
+	border-top: 1px solid var(--ap-border);
+}
+
+.alwayspass-lock-note svg {
+	width: 14px;
+	height: 14px;
+	flex-shrink: 0;
+}
+
+/* Inline forms sit in flex rows without adding a line break */
+.alwayspass-inline-form {
+	display: inline-flex;
+	margin: 0;
+}
+
+/* Link-styled button, for the stale-status notice */
+.alwayspass-link-btn {
+	background: none;
+	border: none;
+	padding: 0;
+	margin: 0 0 12px;
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--ap-primary);
+	cursor: pointer;
+	text-decoration: underline;
+}
+
+/* In a row of buttons, the link button sits on the same line as its neighbours */
+.alwayspass-actions .alwayspass-link-btn {
+	margin: 0;
+}
+
+.alwayspass-link-btn:hover,
+.alwayspass-link-btn:focus {
+	color: var(--ap-primary-dark);
+}
+
+.alwayspass-notice--stale {
+	padding-bottom: 4px;
+}
+
+/* Script path */
+.alwayspass-script-path {
+	font-size: 13px;
+	color: var(--ap-muted);
+	margin: 0;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.alwayspass-script-label {
+	font-weight: 600;
+}
+
+.alwayspass-script-path code {
+	font-size: 12px;
+	background: var(--ap-bg-page);
+	border: 1px solid var(--ap-border);
+	border-radius: 6px;
+	padding: 2px 8px;
+	color: var(--ap-primary-dark);
+}
+
+/* Divider */
+.alwayspass-divider {
+	border: none;
+	border-top: 1px solid var(--ap-border);
+	margin: 24px 0;
+}
+
+/* Actions */
+.alwayspass-actions {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+/* Buttons */
+.alwayspass-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 14px;
+	font-weight: 600;
+	padding: 10px 20px;
+	border-radius: 8px;
+	border: none;
+	cursor: pointer;
+	text-decoration: none;
+	transition: background .15s, transform .1s, box-shadow .15s;
+	line-height: 1;
+	white-space: nowrap;
+}
+
+.alwayspass-btn svg {
+	width: 16px;
+	height: 16px;
+	flex-shrink: 0;
+}
+
+.alwayspass-btn:focus-visible {
+	outline: 3px solid var(--ap-primary);
+	outline-offset: 2px;
+}
+
+.alwayspass-btn:active {
+	transform: translateY(1px);
+}
+
+/* Primary */
+.alwayspass-btn--primary {
+	background: var(--ap-primary) !important;
+	color: #fff;
+	box-shadow: 0 1px 3px rgba(99,102,241,.4);
+}
+.alwayspass-btn--primary:hover,
+.alwayspass-btn--primary:focus {
+	background: var(--ap-primary-dark);
+	color: #fff;
+	box-shadow: 0 4px 12px rgba(99,102,241,.35);
+}
+
+/* Danger */
+.alwayspass-btn--danger {
+	background: var(--ap-danger) !important;
+	color: #fff;
+	box-shadow: 0 1px 3px rgba(239,68,68,.35);
+}
+.alwayspass-btn--danger:hover,
+.alwayspass-btn--danger:focus {
+	background: var(--ap-danger-dark);
+	color: #fff;
+	box-shadow: 0 4px 12px rgba(239,68,68,.3);
+}
+
+/* Success */
+.alwayspass-btn--success {
+	background: var(--ap-success) !important;
+	color: #fff;
+	box-shadow: 0 1px 3px rgba(34,197,94,.35);
+}
+.alwayspass-btn--success:hover,
+.alwayspass-btn--success:focus {
+	background: var(--ap-success-dark);
+	color: #fff;
+	box-shadow: 0 4px 12px rgba(34,197,94,.3);
+}
+
+/* Outline */
+.alwayspass-btn--outline {
+	background: #fff;
+	color: var(--ap-text);
+	border: 1px solid var(--ap-border);
+	box-shadow: 0 1px 3px rgba(0,0,0,.06);
+}
+.alwayspass-btn--outline:hover,
+.alwayspass-btn--outline:focus {
+	background: var(--ap-bg-page);
+	border-color: #d1d5db;
+	color: var(--ap-text);
+	box-shadow: 0 2px 8px rgba(0,0,0,.08);
+}
+
+/* Footer note */
+.alwayspass-footer-note {
+	text-align: center;
+	color: var(--ap-muted);
+	font-size: 13px;
+	margin-top: 20px;
+}
+
+.alwayspass-footer-note a {
+	color: var(--ap-primary);
+	text-decoration: none;
+}
+.alwayspass-footer-note a:hover {
+	text-decoration: underline;
+}
+
+/* ------------------------------------------------------------------
+   Small screens. 782px is WordPress's own admin breakpoint, where the
+   sidebar collapses and controls grow to touch size.
+   ------------------------------------------------------------------ */
+@media screen and (max-width: 782px) {
+	.alwayspass-card {
+		padding: 20px 18px;
+	}
+
+	.alwayspass-logo {
+		height: 120px;
+	}
+
+	/* Buttons go full width rather than squeezing onto one line. */
+	.alwayspass-actions,
+	.alwayspass-inline-form {
+		display: flex;
+		flex-direction: column;
+		align-items: stretch;
+		width: 100%;
+	}
+
+	.alwayspass-actions form,
+	.alwayspass-actions .alwayspass-btn {
+		width: 100%;
+		justify-content: center;
+	}
+
+	.alwayspass-detail-row {
+		align-items: flex-start;
+		flex-direction: column;
+		gap: 4px;
+	}
+
+	.alwayspass-details-panel dl {
+		grid-template-columns: 1fr;
+		gap: 2px;
+	}
+
+	.alwayspass-details-panel dd {
+		margin-bottom: 8px;
+	}
+}
